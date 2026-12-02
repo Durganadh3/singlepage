@@ -1,8 +1,4 @@
 # singlepage
 my info
 added my personal info
-
-
-
-
-dog
+add new line
